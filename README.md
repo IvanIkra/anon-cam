@@ -75,13 +75,6 @@ The application uses irreversible anonymization methods:
 3. **Block shuffling** - permutes image blocks
 4. **Blur** - Gaussian blur for smoothing
 
-### Performance
-
-- Optimized face detection (every N-th frame)
-- Configurable detection resolution
-- Caching face detection results
-- Efficient frame processing
-
 ## Virtual Camera
 
 To use a virtual camera, install an additional dependency:
@@ -122,20 +115,3 @@ The application includes a built-in logging system:
 ## License
 
 This project is distributed under the MIT license. See the `LICENSE` file for details.
-
-## Contributing
-
-We welcome contributions to the project. Please:
-
-1. Fork the repository
-2. Create a branch for a new feature
-3. Make your changes
-4. Open a Pull Request
-
-## Support
-
-If you have problems or questions:
-
-1. Check the "Troubleshooting" section
-2. Create an Issue in the GitHub repository
-3. Attach logs from the application's "Logs" window
